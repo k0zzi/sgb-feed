@@ -1,4 +1,4 @@
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 # tzdata: log times and Lite windows are computed in the configured TZ
 RUN apt-get update && apt-get install -y --no-install-recommends tzdata \
